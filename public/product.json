@@ -1,0 +1,221 @@
+[
+  {
+    "image": "https://i.ibb.co.com/fdZzKk8n/demo-app-1.webp",
+    "title": "ChatFlow AI",
+    "companyName": "NeuraSoft",
+    "id": 1,
+    "description": "An AI-powered messaging app that helps you communicate smarter and faster.",
+    "size": 82,
+    "reviews": 15832,
+    "ratingAvg": 4.6,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 412 },
+      { "name": "2 star", "count": 683 },
+      { "name": "3 star", "count": 1243 },
+      { "name": "4 star", "count": 4321 },
+      { "name": "5 star", "count": 10173 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/HT5JVpQ7/demo-app-2.webp",
+    "title": "FitTrack Pro",
+    "companyName": "WellnessTech",
+    "id": 2,
+    "description": "Track your fitness goals, workouts, and health progress with ease.",
+    "size": 65,
+    "reviews": 9320,
+    "ratingAvg": 4.4,
+    "downloads": 1750000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 540 },
+      { "name": "3 star", "count": 1150 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 4530 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/cKChwbs7/demo-app-3.webp",
+    "title": "Musicly",
+    "companyName": "Echo Studios",
+    "id": 3,
+    "description": "Stream unlimited music and create personalized playlists anytime.",
+    "size": 120,
+    "reviews": 22045,
+    "ratingAvg": 4.8,
+    "downloads": 5400000,
+    "ratings": [
+      { "name": "1 star", "count": 540 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 5100 },
+      { "name": "5 star", "count": 14505 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/JjpqKHTP/demo-app-4.webp",
+    "title": "PixArt Studio",
+    "companyName": "CreativeMind Inc.",
+    "id": 4,
+    "description": "Create stunning artwork, edit photos, and enhance creativity.",
+    "size": 95,
+    "reviews": 17800,
+    "ratingAvg": 4.5,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 620 },
+      { "name": "2 star", "count": 910 },
+      { "name": "3 star", "count": 1780 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 9690 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/5XPRHH9y/demo-app-5.webp",
+    "title": "LearnHub",
+    "companyName": "EduVerse",
+    "id": 5,
+    "description": "Online learning app with thousands of video lessons and quizzes.",
+    "size": 70,
+    "reviews": 12400,
+    "ratingAvg": 4.7,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 480 },
+      { "name": "3 star", "count": 1150 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 6960 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gFcKvrpS/demo-app-6.webp",
+    "title": "TaskZen",
+    "companyName": "FlowApps",
+    "id": 6,
+    "description": "Boost your productivity with smart task management and reminders.",
+    "size": 52,
+    "reviews": 8930,
+    "ratingAvg": 4.3,
+    "downloads": 980000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 710 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2950 },
+      { "name": "5 star", "count": 3370 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Jj6c9fpB/dog.png",
+    "title": "Travelio",
+    "companyName": "SkyTrip",
+    "id": 7,
+    "description": "Plan your trips, book hotels, and find great destinations worldwide.",
+    "size": 110,
+    "reviews": 17560,
+    "ratingAvg": 4.2,
+    "downloads": 2700000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 8160 }
+    ]
+  },
+ 
+  {
+    "image": "https://i.ibb.co.com/gLqQ1NXt/Flower-01.png",
+    "title": "GameSter",
+    "companyName": "PixelStorm",
+    "id": 9,
+    "description": "Play and discover hundreds of exciting mobile games in one place.",
+    "size": 180,
+    "reviews": 30200,
+    "ratingAvg": 4.9,
+    "downloads": 7800000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6600 },
+      { "name": "5 star", "count": 19100 }
+    ]
+  },
+ 
+  {
+    "image": "https://i.ibb.co.com/VWN02XXZ/pngwing-7.png",
+    "title": "MediLink",
+    "companyName": "CareTech",
+    "id": 11,
+    "description": "Book doctor appointments and manage your health records easily.",
+    "size": 73,
+    "reviews": 9700,
+    "ratingAvg": 4.6,
+    "downloads": 1950000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 490 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 4400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/rRkRnK9b/Rectangle-5.png",
+    "title": "NewsWise",
+    "companyName": "GlobalMedia",
+    "id": 12,
+    "description": "Get the latest breaking news, updates, and analysis from around the world.",
+    "size": 60,
+    "reviews": 13200,
+    "ratingAvg": 4.3,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 520 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 6280 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/XnNNpmL/Rectangle-6.png",
+    "title": "Langly",
+    "companyName": "Polyglot Co.",
+    "id": 13,
+    "description": "Learn new languages with fun lessons, quizzes, and AI conversation.",
+    "size": 98,
+    "reviews": 18600,
+    "ratingAvg": 4.8,
+    "downloads": 3400000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 11400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/TqM5Ks1D/pngwing-8.png",
+    "title": "WalletPlus",
+    "companyName": "FinTech Global",
+    "id": 14,
+    "description": "Manage your expenses, track spending, and save smarter.",
+    "size": 80,
+    "reviews": 14300,
+    "ratingAvg": 4.2,
+    "downloads": 2700000,
+    "ratings": [
+      { "name": "1 star", "count": 760 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 6640 }
+    ]
+  }
+
+]
