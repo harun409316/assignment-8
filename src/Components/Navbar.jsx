@@ -1,6 +1,6 @@
 import React from 'react';
 import imgHome from '../assets/logo.png'
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
     return (
@@ -13,10 +13,16 @@ const Navbar = () => {
       <ul
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Home</a></li>
+        <li>
+          <NavLink to="/">Home</NavLink>
+        </li>
        
-        <li><a>App</a></li>
-        <li><a>Installation</a></li>
+       <li>
+         <NavLink to="/allApp">App</NavLink>
+       </li>
+        <li>
+          <NavLink to="/installation">Installation</NavLink>
+        </li>
       </ul>
     </div>
     <a className="btn btn-ghost text-xl">
@@ -27,10 +33,16 @@ const Navbar = () => {
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal text-2xl px-1">
-      <li><a>Home</a></li>
-     
-      <li><a>App</a></li>
-      <li><a>Installation</a></li>
+     <li>
+          <NavLink to="/">Home</NavLink>
+        </li>
+       
+       <li>
+         <NavLink to="/allApp">App</NavLink>
+       </li>
+        <li>
+          <NavLink to="/installation">Installation</NavLink>
+        </li>
     </ul>
   </div>
   <div className="navbar-end">

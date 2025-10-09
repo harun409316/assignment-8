@@ -5,6 +5,11 @@ import Product from '../Pages/Product';
 import MainLayout from '../Layouts/MainLayout';
 import ErrorPage from '../Pages/ErrorPage';
 import WishList from '../Pages/WishList';
+import Banner from '../Pages/Banner';
+import AllApps from '../Pages/AllApps';
+import Installation from '../Pages/Installation';
+import AppDetailse from '../Pages/AppDetailse';
+
 
 
 const router = createBrowserRouter([
@@ -18,7 +23,7 @@ const router = createBrowserRouter([
              {
     index: true,
     Component: Home,
-    loader: () => fetch('/product.json'),
+   
   },
   {
     path: "/product",
@@ -28,15 +33,28 @@ const router = createBrowserRouter([
     path: "/wishList",
     Component: WishList,
   },
+ 
+  {
+    path: "/allApp",
+    Component: AllApps,
+   
+  },
+  {
+    path: "/installation",
+    Component: Installation,
+    
+  },
+  {
+    path: "/appDetailse/:id",
+    Component: AppDetailse,
+    
+  },
 
 
 
         ],
     },
-    {
-        path: '/about',
-        Component: ErrorPage,
-    },
+    
 
    
 ]);

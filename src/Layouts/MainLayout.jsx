@@ -2,15 +2,19 @@ import React from 'react';
 import Navbar from '../Components/Navbar';
 import Footer from '../Components/Footer';
 import { Outlet } from 'react-router';
+import { ToastContainer } from 'react-toastify';
+
 
 const MainLayout = () => {
     return (
-        <div className='flex flex-col min-h-screen'>
+        <div className='flex flex-col min-h-screen bg-gray-200'>
             <Navbar />
-            <div className=' max-w-screen-xl w-full px-8 md:px-8 lg:px-10 mx-auto  py-8 md:py-8 lg:py-10 flex-1'>
+           
+            <div className=' max-w-screen-xl w-full px-8 md:px-8 lg:px-10 mx-auto   py-8 md:py-8 lg:py-10 flex-1'>
                 <Outlet/>
             </div>
             <Footer/>
+            <ToastContainer />
         </div>
     );
 };
