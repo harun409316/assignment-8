@@ -1,15 +1,13 @@
 import React, {  } from 'react';
 import {  NavLink  } from 'react-router';
-
 import ProductCard from '../Components/ProductCard';
 import img1 from '../assets/icon-ratings.png'
 import img2 from '../assets/icon-downloads.png'
 import imgPlay from '../assets/google-playstore.svg'
 import imgApp from '../assets/app-store.svg'
 import imgBanner from '../assets/hero.png'
-import LoadingSpinner from '../Components/loadingSpinner';
-
 import useProducts from '../hooks/useProduct';
+import LoadingSpin from '../Components/LoadingSpin';
 
 
 
@@ -21,7 +19,7 @@ const Home = () => {
   if(loading){
     return(
         <div className='flex justify-center items-center h-screen'>
-            <LoadingSpinner/>
+           <LoadingSpin/>
 
         </div>
     )

@@ -8,18 +8,24 @@ import {  Link, useNavigate, useParams } from 'react-router';
 import useProducts from '../hooks/useProduct';
 import { toast } from 'react-toastify';
 import { Area, Bar, CartesianGrid, ComposedChart, Legend, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import LoadingSpin from '../Components/LoadingSpin';
+
+
 
 const AppDetailse = () => {
     
     const {id} = useParams()
     const navigate = useNavigate();
-    const {products, loading, error} = useProducts()
+    const {products, loading} = useProducts()
     const product = products.find(p => String(p.id) === id)
 
     const [isInstalled, setIsInstalled] = useState(false);
 
-      if (!product) {
-        return <p className="text-center text-xl mt-10">Product not found!</p>;
+    //   if (!product) {
+    //     return <p className="text-center text-xl mt-10">Product not found!</p>;
+    // }
+    if (loading){ 
+      return <div> <LoadingSpin/> </div>
     }
     const {companyName, image,title, size, reviews} = product || {}
     // handler button  

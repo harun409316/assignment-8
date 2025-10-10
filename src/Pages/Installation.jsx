@@ -4,6 +4,7 @@ import img1 from '../assets/icon-ratings.png'
 import img2 from '../assets/icon-downloads.png'
 import { toast } from 'react-toastify';
 import { loadInstallation } from '../utilities/localStorage';
+import LoadingSpin from '../Components/LoadingSpin';
 
 const Installation = () => {
            
@@ -20,7 +21,7 @@ const Installation = () => {
                 setInstallation(updatedList)
                 localStorage.setItem('installation', JSON.stringify(updatedList));
                 toast.warning('App Uninstalled successfully!');
-
+              <LoadingSpin/>
             };
 
             const sortedItem = (() =>{

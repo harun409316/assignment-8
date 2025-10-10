@@ -4,13 +4,9 @@ import Home from '../Pages/Home';
 
 import MainLayout from '../Layouts/MainLayout';
 import ErrorPage from '../Pages/ErrorPage';
-import WishList from '../Pages/WishList';
-
 import AllApps from '../Pages/AllApps';
 import Installation from '../Pages/Installation';
 import AppDetailse from '../Pages/AppDetailse';
-
-
 
 const router = createBrowserRouter([
     {
@@ -26,10 +22,7 @@ const router = createBrowserRouter([
    
   },
   
-  {
-    path: "/wishList",
-    Component: WishList,
-  },
+ 
  
   {
     path: "/allApp",

@@ -1,8 +1,12 @@
 import React from 'react';
 import imgHome from '../assets/logo.png'
-import { Link, NavLink } from 'react-router';
+import {  NavLink } from 'react-router';
 
 const Navbar = () => {
+  const navLinkClass = ({isActive}) =>{
+   return isActive ? "border-b-2 border-red-500 font semibold"
+    : "hover:border-b-2 border-[#632ee3] transition-all";
+  }
     return (
         <div className="navbar bg-base-100 shadow-sm">
   <div className="navbar-start">
@@ -14,14 +18,14 @@ const Navbar = () => {
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
         <li>
-          <NavLink to="/">Home</NavLink>
+          <NavLink to="/"className={navLinkClass}>Home</NavLink>
         </li>
        
        <li>
-         <NavLink to="/allApp">App</NavLink>
+         <NavLink to="/allApp"className={navLinkClass}>App</NavLink>
        </li>
         <li>
-          <NavLink to="/installation">Installation</NavLink>
+          <NavLink to="/installation"className={navLinkClass}>Installation</NavLink>
         </li>
       </ul>
     </div>
@@ -32,16 +36,16 @@ const Navbar = () => {
 
   </div>
   <div className="navbar-center hidden lg:flex">
-    <ul className="menu menu-horizontal text-2xl px-1">
+    <ul className="menu menu-horizontal text-2xl gap-6 px-1">
      <li>
-          <NavLink to="/">Home</NavLink>
+          <NavLink to="/"className={navLinkClass}>Home</NavLink>
         </li>
        
        <li>
-         <NavLink to="/allApp">App</NavLink>
+         <NavLink to="/allApp"className={navLinkClass}>App</NavLink>
        </li>
         <li>
-          <NavLink to="/installation">Installation</NavLink>
+          <NavLink to="/installation"className={navLinkClass}>Installation</NavLink>
         </li>
     </ul>
   </div>

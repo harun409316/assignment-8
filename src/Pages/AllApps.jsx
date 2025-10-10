@@ -11,7 +11,7 @@ const AllApps = () => {
      const [search, setSearch] = useState('')
      const term = search.trim().toLocaleLowerCase()
     const searchApps = term? products.filter(app => app.companyName.toLocaleLowerCase().includes(term)): products;
-    console.log(searchApps);
+    // console.log(searchApps);
   
     return (
                <div>
