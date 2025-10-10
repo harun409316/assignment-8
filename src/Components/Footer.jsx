@@ -4,7 +4,7 @@ import imgHome from '../assets/logo.png'
 const Footer = () => {
     return (
         <div>
-         <footer className="footer sm:footer-horizontal bg-base-300 text-base-content p-10">
+         <footer className="footer justify-center grid grid-cols-3 md:grid-cols-4 text-center items-center sm:footer-horizontal bg-base-300 text-base-content p-10">
   <nav>
     <a className="btn btn-ghost text-xl justify-center mt-10 ">
            <img className='w-[40px] h-[40px]' src={imgHome} alt="" />

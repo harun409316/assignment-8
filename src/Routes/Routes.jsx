@@ -39,14 +39,9 @@ const router = createBrowserRouter([
     Component: AppDetailse,
     
   },
-
-
-
         ],
     },
-    
-
-   
+       
 ]);
 
 export default router;
