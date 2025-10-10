@@ -1,19 +1,20 @@
-import React, { useEffect, useState } from 'react';
+import React, {  useState } from 'react';
 
 import img1 from '../assets/icon-ratings.png'
 import img2 from '../assets/icon-downloads.png'
 import { toast } from 'react-toastify';
+import { loadInstallation } from '../utilities/localStorage';
 
 const Installation = () => {
            
-           const [installation, setInstallation] = useState([])
+           const [installation, setInstallation] = useState(() => loadInstallation())
            const [sortOrder, setSortOrder] = useState('none');
-           useEffect(() => {
-            const saveList = JSON.parse(localStorage.getItem('installation'))
-            if(saveList) setInstallation(saveList)
+          
+//  useEffect(() => {
+//             const saveList = JSON.parse(localStorage.getItem('installation'))
+//             if(saveList) setInstallation(saveList)
 
-            }, [])
-
+//             }, [])
             const handleUninstall = (id) => {
                 const updatedList = installation.filter((item) => item.id !== id);
                 setInstallation(updatedList)

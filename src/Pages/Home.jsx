@@ -7,20 +7,35 @@ import img2 from '../assets/icon-downloads.png'
 import imgPlay from '../assets/google-playstore.svg'
 import imgApp from '../assets/app-store.svg'
 import imgBanner from '../assets/hero.png'
-
+import LoadingSpinner from '../Components/loadingSpinner';
 
 import useProducts from '../hooks/useProduct';
+
+
+
 
 
 const Home = () => {
    
    const {products, loading, error } = useProducts()
-  
+  if(loading){
+    return(
+        <div className='flex justify-center items-center h-screen'>
+            <LoadingSpinner/>
+
+        </div>
+    )
+  }
+  if(error){
+    return <p className='text-center text-red-500 mt-10'>Failed to load apps!</p>
+  }
    const limitedProducts = products.slice(0,8);
    
   
     return (
+        
         <div>
+            
             <div>
           <div className='bg-[#D2D2D2] '>
             <div>
@@ -31,9 +46,9 @@ const Home = () => {
             <div className='flex gap-4 items-center justify-center mb-10'>
              
                     
-                    <button className="btn btn-soft"><span><img className=' w-[30px]' src={imgPlay} alt="" /></span>Google Play</button>
+                    <a href='https://play.google.com/store/games?hl=en&pli=1' className="btn btn-soft"><span><img className=' w-[30px]' src={imgPlay} alt="" /></span>Google Play</a>
               
-                <button className="btn btn-soft btn-primary"><span><img className=' w-[30px]' src={imgApp} alt="" /></span>App Store</button>
+                <a href='https://www.apple.com/app-store/' className="btn btn-soft btn-primary"><span><img className=' w-[30px]' src={imgApp} alt="" /></span>App Store</a>
             </div>
             <div className=' flex justify-center items-center'>
                 <img className=' '  src={imgBanner} alt="" />

@@ -36,7 +36,7 @@ const AppDetailse = () => {
         let updatedList = []
         if(existingList){
             const isDuplicate = existingList.some(p => p.id === product.id)
-            if(isDuplicate) return toast('Sorry to stored');
+            if(isDuplicate) return toast('Already installation');
            updatedList = [...existingList, product]
         }
         else{

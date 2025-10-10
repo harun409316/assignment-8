@@ -46,7 +46,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <NavLink className="btn">Button</NavLink>
+    <a href='https://github.com/harun409316/assignment-8' className="btn btn-primary">Contribute</a>
   </div>
 </div>
     );
