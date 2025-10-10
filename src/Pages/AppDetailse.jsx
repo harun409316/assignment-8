@@ -4,9 +4,10 @@ import img2 from '../assets/icon-downloads.png'
 
 import imglike from '../assets/icon-review.png'
 
-import { Link, useNavigate, useParams } from 'react-router';
+import {  Link, useNavigate, useParams } from 'react-router';
 import useProducts from '../hooks/useProduct';
 import { toast } from 'react-toastify';
+import { Area, Bar, CartesianGrid, ComposedChart, Legend, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
 const AppDetailse = () => {
     
@@ -31,11 +32,25 @@ const AppDetailse = () => {
 
         }, 1000);
         }
+        const existingList = JSON.parse(localStorage.getItem('installation'))
+        let updatedList = []
+        if(existingList){
+            const isDuplicate = existingList.some(p => p.id === product.id)
+            if(isDuplicate) return toast('Sorry to stored');
+           updatedList = [...existingList, product]
+        }
+        else{
+            updatedList.push(product)
+        }
+        localStorage.setItem("installation", JSON.stringify(updatedList))
+
        
     };
-     
+
+   
     return (
-       <div className="card card-side bg-base-100 justify-center items-center  shadow-sm">
+  <div>
+         <div className="card card-side bg-base-100 justify-center items-center  shadow-sm">
   <figure>
     <img className=' p-3'
       src={image}
@@ -83,6 +98,44 @@ const AppDetailse = () => {
     </div>
   </div>
 </div>
+
+
+
+{/* Chart here  */}
+<div className='space-y-6'>
+<h3 className='text-3xl font-semibold my-10 text-center'>Ratings summery</h3>
+<div className='bg-base-100 border rounded-xl p-4 h-80'>
+    <ResponsiveContainer width="100%" height="100%">
+        <ComposedChart
+          layout="vertical"
+          width={500}
+          height={400}
+          data={[...product.ratings].reverse()}
+          margin={{
+            top: 20,
+            right: 20,
+            bottom: 20,
+            left: 20,
+          }}
+        >
+          <CartesianGrid stroke="#f5f5f5" />
+          <XAxis type="number" dataKey="count" />
+          <YAxis dataKey="name" type="category" />
+          <Tooltip />
+          <Legend />
+          {/* <Area dataKey="amt" fill="#8884d8" stroke="#8884d8" /> */}
+          <Bar dataKey="count" barSize={20} fill="#413ea0" />
+          <Line dataKey="count" stroke="#ff7300" />
+        </ComposedChart>
+      </ResponsiveContainer>
+   
+
+
+</div>
+</div>
+
+  </div>
+
     );
 };
 

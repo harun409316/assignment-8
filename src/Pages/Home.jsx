@@ -1,6 +1,6 @@
 import React, {  } from 'react';
 import {  NavLink  } from 'react-router';
-import Product from './Product';
+
 import ProductCard from '../Components/ProductCard';
 import img1 from '../assets/icon-ratings.png'
 import img2 from '../assets/icon-downloads.png'
